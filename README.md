@@ -23,6 +23,21 @@ L'application sera alors accessible directement depuis votre navigateur :
 
 ---
 
+## 📖 Guide d'Utilisation
+
+L'application offre un parcours très simple pour les participants :
+
+1. **Inscription / Connexion :** Chaque joueur doit se créer un compte (ou se connecter) pour associer ses réponses à son profil.
+2. **Le Tableau de Bord (Dashboard) :** Une fois connecté, l'utilisateur a une vue d'ensemble sur son profil.
+3. **Menu des Catégories :** Le joueur se rend sur l'onglet *Catégories* pour sélectionner le thème du quiz auquel il veut participer.
+4. **La Session de Jeu (Le Live Poll) :** 
+   - Les questions s'enchaînent dynamiquement sans nécessiter de recharger toute la page.
+   - À chaque choix, la réponse est envoyée en direct à la base de données.
+   - Si la réponse est correcte, les points s'accumulent instantanément.
+5. **Le Classement (Leaderboard) :** Accessible dans le menu principal, il affiche le "Top 20" de tous les utilisateurs (triés par score total cumulé). Parfait pour attiser la compétition !
+
+---
+
 ## 🗄️ Base de Données & Identifiants
 
 Pour visualiser le contenu de la base de données (pour voir les questions, les utilisateurs ou les réponses), vous n'avez besoin de rien installer, l'application est fournie avec **Adminer**.
