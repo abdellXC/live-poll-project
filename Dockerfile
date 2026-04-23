@@ -10,17 +10,11 @@ RUN apk add --no-cache \
     unzip \
     icu-dev \
     oniguruma-dev \
-    freetype-dev \
-    libjpeg-turbo-dev \
-    libpng-dev \
     linux-headers \
-    nodejs \
-    npm \
     git
 
 # Install PHP extensions
-RUN docker-php-ext-configure gd --with-freetype --with-jpeg \
-    && docker-php-ext-install \
+RUN docker-php-ext-install \
     pdo \
     pdo_pgsql \
     pgsql \
@@ -29,7 +23,6 @@ RUN docker-php-ext-configure gd --with-freetype --with-jpeg \
     mbstring \
     bcmath \
     pcntl \
-    gd \
     opcache
 
 # Install Redis extension
